@@ -1,8 +1,40 @@
 {
-  "generatedAt": "2026-11-09T08:13:09.569Z",
+  "generatedAt": "2026-11-16T08:08:22.500Z",
   "sourcesChecked": 6,
   "sourcesAvailable": 5,
   "items": [
+    {
+      "title": "We’re introducing a new transparency tool for invalid traffic in Google Ads.",
+      "url": "https://blog.google/products/ads-commerce/invalid-traffic-overview-google-ads/",
+      "source": "Google Ads & Commerce Blog",
+      "publishedAt": "2026-11-12T13:00:00.000Z",
+      "category": "Google Ads",
+      "summary": "Google Ads introduces the Invalid Traffic Overview Card for campaign transparency. See your savings and credits from November 2026. Get the details."
+    },
+    {
+      "title": "Your Brand Traffic Is Flattering Your Google Ads Results",
+      "url": "https://ppchero.com/your-brand-traffic-is-flattering-your-google-ads-results/",
+      "source": "PPC Hero",
+      "publishedAt": "2026-11-12T11:22:48.000Z",
+      "category": "转化与落地页",
+      "summary": "Your blended CPA may be flattering you. In two Google Ads audits, brand searches drove over half of conversions on just over a third of spend. Here's the fix."
+    },
+    {
+      "title": "How to Evaluate Performance Max Beyond Conversion Volume",
+      "url": "https://ppchero.com/how-to-evaluate-performance-max-beyond-conversion-volume/",
+      "source": "PPC Hero",
+      "publishedAt": "2026-11-11T10:22:56.000Z",
+      "category": "转化与落地页",
+      "summary": "Evaluate Google Ads Performance Max beyond conversion volume with ROAS, margin, conversion quality and incrementality testing for cross-border ecommerce brands."
+    },
+    {
+      "title": "How to Set Up a Google Ads Account: The Step-by-Step Guide",
+      "url": "https://www.wordstream.com/blog/set-up-google-ads-account",
+      "source": "WordStream",
+      "publishedAt": "2026-11-10T12:30:06.000Z",
+      "category": "Google Ads",
+      "summary": "Get the five simple steps to set up your Google Ads account, plus what you need to know before you get started."
+    },
     {
       "title": "The 2026 Holiday PPC Guide for B2B SaaS: Plan for January Pipeline, Not December Leads",
       "url": "https://ppchero.com/the-2026-holiday-ppc-guide-for-b2b-saas/",
@@ -258,17 +290,13 @@
       "publishedAt": "2026-07-29T15:30:00.000Z",
       "category": "Google Ads",
       "summary": "Prepare for the holiday season with upgraded tROAS bid"
-    },
-    {
-      "title": "Google Ads 入门：先理解广告类型、关键词和转化追踪",
-      "url": "articles/google-ads-basics.html",
-      "source": "站内原创",
-      "publishedAt": "2026-09-11T00:00:00.000Z",
-      "category": "Google Ads",
-      "summary": "适合外贸企业、工厂、跨境电商和创业项目阅读的基础教程，先把广告类型、投放前准备和常见误区弄清楚。"
     }
   ],
   "topicIdeas": [
+    "Google Ads：We’re introducing a new transparency tool for invalid traffic in Google Ads.",
+    "转化与落地页：Your Brand Traffic Is Flattering Your Google Ads Results",
+    "转化与落地页：How to Evaluate Performance Max Beyond Conversion Volume",
+    "Google Ads：How to Set Up a Google Ads Account: The Step-by-Step Guide",
     "广告投放：The 2026 Holiday PPC Guide for B2B SaaS: Plan for January Pipeline, Not December Leads",
     "Meta / Facebook：Meta Ads Testing, YouTube Analysis, and Industry News",
     "Google Ads：6 Hidden Settings to Check in Your Google Ads Account Right Now!",
@@ -282,10 +310,6 @@
     "Google Ads：How to Do Competitive Conquesting in Google Ads Without Breaking the Bank",
     "Meta / Facebook：A Complete Guide to Meta Ads Placements for 2026",
     "Meta / Facebook：Facebook Ads Benchmarks 2026: NEW Data, Trends, & Insights for Your Industry",
-    "转化与落地页：Your ROAS Went Up. Where Did It Come From?",
-    "Google Ads：Guide your campaign spending with new priority and allocation features",
-    "转化与落地页：Beyond Search: Winning Local Customers on Display & Demand Gen",
-    "转化与落地页：AI Landing Pages: From Project Plan to Published Page",
-    "转化与落地页：Landing Page Best Practices: When to Trust Them and When to Question Them"
+    "转化与落地页：Your ROAS Went Up. Where Did It Come From?"
   ]
 }

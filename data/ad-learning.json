@@ -1,8 +1,40 @@
 {
-  "generatedAt": "2026-11-16T08:08:22.500Z",
+  "generatedAt": "2026-11-23T09:18:36.091Z",
   "sourcesChecked": 6,
   "sourcesAvailable": 5,
   "items": [
+    {
+      "title": "The Complete Guide to Facebook Ads Conversion Tracking in Meta Ads",
+      "url": "https://www.wordstream.com/blog/facebook-ads-conversion-tracking",
+      "source": "WordStream",
+      "publishedAt": "2026-11-20T12:30:17.000Z",
+      "category": "Meta / Facebook",
+      "summary": "Learn how to set up Meta Ads conversion tracking with the Meta Pixel and Conversions API, configure events, verify tracking, and improve campaign data."
+    },
+    {
+      "title": "The Claudit: Navigating the Rise of AI PPC Audits",
+      "url": "https://ppchero.com/the-claudit-navigating-the-rise-of-ppc-audits/",
+      "source": "PPC Hero",
+      "publishedAt": "2026-11-20T11:18:15.000Z",
+      "category": "广告投放",
+      "summary": "AI PPC audits can uncover valuable insights, but they often miss context, prioritise biased best practices, and overwhelm account managers. Here’s how to make them useful."
+    },
+    {
+      "title": "Build strategic A/B tests to grow your ad performance.",
+      "url": "https://blog.google/products/ads-commerce/ads-decoded-ab-testing/",
+      "source": "Google Ads & Commerce Blog",
+      "publishedAt": "2026-11-19T17:00:00.000Z",
+      "category": "Google Ads",
+      "summary": "Improve your Google Ads performance with expert A/B testing strategies. Master AI Max experiments and Smart Bidding with our latest guide. Listen now."
+    },
+    {
+      "title": "How (& How Not) to Use AI for Keyword Research",
+      "url": "https://www.wordstream.com/blog/how-to-use-ai-for-keyword-research",
+      "source": "WordStream",
+      "publishedAt": "2026-11-16T12:30:01.000Z",
+      "category": "搜索广告",
+      "summary": "Learn five practical ways to use AI for keyword research, plus five mistakes to avoid"
+    },
     {
       "title": "We’re introducing a new transparency tool for invalid traffic in Google Ads.",
       "url": "https://blog.google/products/ads-commerce/invalid-traffic-overview-google-ads/",
@@ -258,41 +290,13 @@
       "publishedAt": "2026-08-21T11:23:35.000Z",
       "category": "广告投放",
       "summary": "Performance Max often reports your best return because it is quietly buying your own brand. Here is the audit that sizes the leak, and the levers that plug it."
-    },
-    {
-      "title": "The Silver Lining of August 17: How Google’s Bidding Change Solves Budget Scaling Fluctuations",
-      "url": "https://ppchero.com/the-silver-lining-of-august-17-how-googles-bidding-change-solves-budget-scaling-fluctuations/",
-      "source": "PPC Hero",
-      "publishedAt": "2026-08-18T13:57:38.000Z",
-      "category": "Google Ads",
-      "summary": "Google’s August 17 bidding change pulls budget-limited campaigns back to their set targets. Which campaigns are affected, and how to prepare before the date."
-    },
-    {
-      "title": "Reddit Is Where Search & Social Collide. Is Your Paid Strategy Ready for the Impact?",
-      "url": "https://ppchero.com/reddit-is-where-search-social-collide-is-your-paid-strategy-ready-for-the-impact/",
-      "source": "PPC Hero",
-      "publishedAt": "2026-08-14T12:23:45.000Z",
-      "category": "搜索广告",
-      "summary": "Reddit isn't just social or search marketing; it’s both. See why its audience and targeting options make it a paid media opportunity you can't ignore."
-    },
-    {
-      "title": "Evolve your marketing with new AI tools",
-      "url": "https://blog.google/products/ads-commerce/google-ads-analytics-ai-updates/",
-      "source": "Google Ads & Commerce Blog",
-      "publishedAt": "2026-08-10T14:30:00.000Z",
-      "category": "Google Ads",
-      "summary": "Learn how new AI and agentic experiences across Google Ads an"
-    },
-    {
-      "title": "Prepare for the holiday season with July’s Demand Gen Drop.",
-      "url": "https://blog.google/products/ads-commerce/demand-gen-drop-july-2026/",
-      "source": "Google Ads & Commerce Blog",
-      "publishedAt": "2026-07-29T15:30:00.000Z",
-      "category": "Google Ads",
-      "summary": "Prepare for the holiday season with upgraded tROAS bid"
     }
   ],
   "topicIdeas": [
+    "Meta / Facebook：The Complete Guide to Facebook Ads Conversion Tracking in Meta Ads",
+    "广告投放：The Claudit: Navigating the Rise of AI PPC Audits",
+    "Google Ads：Build strategic A/B tests to grow your ad performance.",
+    "搜索广告：How (& How Not) to Use AI for Keyword Research",
     "Google Ads：We’re introducing a new transparency tool for invalid traffic in Google Ads.",
     "转化与落地页：Your Brand Traffic Is Flattering Your Google Ads Results",
     "转化与落地页：How to Evaluate Performance Max Beyond Conversion Volume",
@@ -306,10 +310,6 @@
     "转化与落地页：Task Automation Tips, AI-Build Landing Pages, and Industry News",
     "Google Ads：New bidding and budgeting tools can transform your upcoming holiday ad strategy.",
     "搜索广告：AI Max in 2026-2027: What’s Working & What Bleeds Budget",
-    "转化与落地页：How to Track Google Ads Conversions in the Age of AI",
-    "Google Ads：How to Do Competitive Conquesting in Google Ads Without Breaking the Bank",
-    "Meta / Facebook：A Complete Guide to Meta Ads Placements for 2026",
-    "Meta / Facebook：Facebook Ads Benchmarks 2026: NEW Data, Trends, & Insights for Your Industry",
-    "转化与落地页：Your ROAS Went Up. Where Did It Come From?"
+    "转化与落地页：How to Track Google Ads Conversions in the Age of AI"
   ]
 }

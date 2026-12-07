@@ -1,8 +1,16 @@
 {
-  "generatedAt": "2026-11-30T10:02:29.767Z",
+  "generatedAt": "2026-12-07T10:03:16.720Z",
   "sourcesChecked": 6,
   "sourcesAvailable": 5,
   "items": [
+    {
+      "title": "Google Ads Is Sourcing Your Video Content",
+      "url": "https://ppchero.com/google-ads-is-sourcing-your-video-content/",
+      "source": "PPC Hero",
+      "publishedAt": "2026-12-04T15:55:59.000Z",
+      "category": "Google Ads",
+      "summary": "Learn how Google Ads really selects and uses videos in Performance Max campaigns, and what you should do about it."
+    },
     {
       "title": "Meta Ads Cost Optimization, Short-Form Video Production, and Industry News",
       "url": "https://www.socialmediaexaminer.com/meta-ads-cost-optimization-short-form-video-production-and-industry-news/",
@@ -282,17 +290,10 @@
       "publishedAt": "2026-09-02T09:00:00.000Z",
       "category": "广告投放",
       "summary": "Ask a B2B team what paid media added to pipeline last quarter, in dollars, and the room goes quiet. Here's how to measure it and defend the number to finance."
-    },
-    {
-      "title": "Black Friday 2026: A Uniquely High-Stakes Quarter",
-      "url": "https://ppchero.com/black-friday-2026/",
-      "source": "PPC Hero",
-      "publishedAt": "2026-08-24T14:04:28.000Z",
-      "category": "广告投放",
-      "summary": "ChatGPT Ads, margin pressure, October launches and automation risk are leading to a perfect storm this Black Friday 2026. Here's how PPC teams should respond."
     }
   ],
   "topicIdeas": [
+    "Google Ads：Google Ads Is Sourcing Your Video Content",
     "Meta / Facebook：Meta Ads Cost Optimization, Short-Form Video Production, and Industry News",
     "Meta / Facebook：The Complete Guide to Facebook Ads Conversion Tracking in Meta Ads",
     "广告投放：The Claudit: Navigating the Rise of AI PPC Audits",
@@ -309,7 +310,6 @@
     "转化与落地页：6 Common (But Killer) Google Ads Optimization Mistakes",
     "广告投放：AI Won’t Save You Time. Not at First. A PPC Experts AI Journey",
     "转化与落地页：Task Automation Tips, AI-Build Landing Pages, and Industry News",
-    "Google Ads：New bidding and budgeting tools can transform your upcoming holiday ad strategy.",
-    "搜索广告：AI Max in 2026-2027: What’s Working & What Bleeds Budget"
+    "Google Ads：New bidding and budgeting tools can transform your upcoming holiday ad strategy."
   ]
 }

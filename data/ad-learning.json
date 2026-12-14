@@ -1,8 +1,16 @@
 {
-  "generatedAt": "2026-12-07T10:03:16.720Z",
+  "generatedAt": "2026-12-14T15:55:41.273Z",
   "sourcesChecked": 6,
   "sourcesAvailable": 5,
   "items": [
+    {
+      "title": "Selling on TikTok, $5 Meta Ads, and Industry News",
+      "url": "https://www.socialmediaexaminer.com/selling-on-tiktok-5-meta-ads-and-industry-news/",
+      "source": "Social Media Examiner",
+      "publishedAt": "2026-12-08T10:30:00.000Z",
+      "category": "Meta / Facebook",
+      "summary": "Training budget left for 2026? Put it toward Social Media Marketing World before it resets, and split your ticket into four payments if that helps. See the tickets → Here’s a recap"
+    },
     {
       "title": "Google Ads Is Sourcing Your Video Content",
       "url": "https://ppchero.com/google-ads-is-sourcing-your-video-content/",
@@ -282,17 +290,10 @@
       "publishedAt": "2026-09-09T16:54:26.000Z",
       "category": "Google Ads",
       "summary": "How GrowRoom built a Google Ads script that automates daily budget pacing across every client account, freeing up time for strategic thinking."
-    },
-    {
-      "title": "Getting a Pipeline Number You Can Defend to Finance",
-      "url": "https://ppchero.com/getting-a-pipeline-you-can-defend-to-finance/",
-      "source": "PPC Hero",
-      "publishedAt": "2026-09-02T09:00:00.000Z",
-      "category": "广告投放",
-      "summary": "Ask a B2B team what paid media added to pipeline last quarter, in dollars, and the room goes quiet. Here's how to measure it and defend the number to finance."
     }
   ],
   "topicIdeas": [
+    "Meta / Facebook：Selling on TikTok, $5 Meta Ads, and Industry News",
     "Google Ads：Google Ads Is Sourcing Your Video Content",
     "Meta / Facebook：Meta Ads Cost Optimization, Short-Form Video Production, and Industry News",
     "Meta / Facebook：The Complete Guide to Facebook Ads Conversion Tracking in Meta Ads",
@@ -309,7 +310,6 @@
     "广告投放：The Ultimate Guide to PPC Acronyms",
     "转化与落地页：6 Common (But Killer) Google Ads Optimization Mistakes",
     "广告投放：AI Won’t Save You Time. Not at First. A PPC Experts AI Journey",
-    "转化与落地页：Task Automation Tips, AI-Build Landing Pages, and Industry News",
-    "Google Ads：New bidding and budgeting tools can transform your upcoming holiday ad strategy."
+    "转化与落地页：Task Automation Tips, AI-Build Landing Pages, and Industry News"
   ]
 }
